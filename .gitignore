@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+screenshots/
+allure-results/
+allure-report/
+.env

@@ -1,0 +1,14 @@
+﻿[
+  {
+    "username": "${APP_USERNAME}",
+    "password": "${APP_PASSWORD}",
+    "role": "user",
+    "expectSuccess": true
+  },
+  {
+    "username": "locked_out_user",
+    "password": "${APP_PASSWORD}",
+    "role": "user",
+    "expectSuccess": false
+  }
+]

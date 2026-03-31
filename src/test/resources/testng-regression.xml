@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite" verbose="1">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="env" value="dev"/>
+
+    <listeners>
+        <listener class-name="framework.utils.RetryListener"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="framework.utils.ScreenshotOnFailureListener"/>
+    </listeners>
+
+    <test name="Regression Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.LoginDDTTest"/>
+            <class name="tests.CheckoutTest"/>
+        </classes>
+    </test>
+</suite>
